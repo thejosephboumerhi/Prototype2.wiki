@@ -10,5 +10,5 @@ The link for the HoverBoard/Racer: [https://youtu.be/XF4HzViMSRk](https://youtu.
 Help for PP: [https://www.youtube.com/watch?v=9tjYz6Ab0oc](https://www.youtube.com/watch?v=9tjYz6Ab0oc)
 
 # Reflection:
-Wait and see for now...
+The feedback was solid for this one, descriptive in the good and bad. Doing a different genre was a good idea, I got to get a good reception by trying to creating something else. People felt the prototype had a great style to it. It highlights some awkwardness with the post-processing and the feel of the vehicle. For some, the ground made the sight of the ramps and your shadow ambiguous (like they blend with the floor), while the placement for them was good nevertheless. If iterated as the final, people would want to this racing game to be featured with the usual racing game stuff, like a map of the track (multiple maps too), opposing AI racers (potentially maybe multiplayer (?), and interactive objects like boost pads. So continuing would lead onto more of the F-Zero-like experience, and I would continue expanding upon the aesthetic I gave (Windows/Vaporwave theme).  
 
